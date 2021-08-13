@@ -9,7 +9,7 @@ image and we have a song playing in the background (for more information about a
 
 #### Player
 
-We have a player gameobject, which has many components and takes care of the heavy lifting.
+We have a player gameobject, which has many components.
 We have the standard Transform, Sprite Renderer, Rigidbody, BoxCollider2D.
 Then we have an Audio source component, which is used for the death sound effect.
 The gameobject also has an Animator, which is used for the running animation and death animation.
