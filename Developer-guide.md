@@ -3,7 +3,7 @@
 ### Start Scene
 
 The start scene is a simple scene. There are a couple of self-explanatory buttons, a background
-image and we have a song playing in the background (for more information about audio, see the [[Audio]] section).
+image and we have a song playing in the background (for more information about audio, see the [Audio](#Audio) section).
 
 ### Game Scene
 
