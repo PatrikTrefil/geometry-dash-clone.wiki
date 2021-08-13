@@ -12,3 +12,22 @@ Alternatively, you can compile the project yourself.
 1. Clone [this repository](https://github.com/PatrikTrefil/geometry-dash-clone.git)
 2. Open it in Unity
 3. Build the project for your platform
+
+## Gameplay
+
+The goal of the game is to get to the end of track. You do that by avoiding all
+obstacles in the way. To avoid obstacles, you can jump, which is done by pressing
+the up arrow on the keyboard. If you go through ivy leaves, you can fly. If you want
+to go up, press the up arrow (or hold). If you want to go down, just wait for gravity
+to do its thing.
+
+While getting to your destination you should not run into any walls. If you accidentally do run
+into a wall, you will have to start again.
+
+The game is quite hard, so prepare to be frustrated.
+
+So far there is only one level, which is a rough remake of *Stereo Madness* from Geometry Dash.
+I believe it should be possible to easily add more levels using some sort of level manager in the future.
+
+In traditional geometry dash, there are more forms than the standard cube and plane, but they are not implemented
+here.
