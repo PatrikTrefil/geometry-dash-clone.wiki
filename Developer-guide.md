@@ -1,5 +1,47 @@
+## Scenes
+
+### Start Scene
+
+The start scene is a simple scene. There are a couple of self-explanatory buttons, a background
+image and we have a song playing in the background (for more information about audio, see the [[Audio]] section).
+
+### Game Scene
+
+#### Player
+
+We have a player gameobject, which has many components and takes care of the heavy lifting.
+We have the standard Transform, Sprite Renderer, Rigidbody, BoxCollider2D.
+Then we have an Audio source component, which is used for the death sound effect.
+The gameobject also has an Animator, which is used for the running animation and death animation.
+We use the Kill (script) component to check if we are not hitting a wall, which is done using raycasts,
+and in case the player dies it plays the death animation, plays the death sound effect and shows the restart menu.
+
+The player gameobject has 3 scripts that take care of player controls and movement. The first script is called Movement
+and as the name suggests, it makes the player move to the right at constant speed. The second script is called Jump,
+which implements jumping. The third script, which is disabled by default, takes care of the plane form of the player.
+
+Currently, the switch between the player forms is done by OnCollision listener of the tiles, that are used as portals.
+If we wanted to add more forms of the player, it would definitely by worth it to make a separate script that manages
+player states, but it seemed like an overkill for now.
+
+There is a very simple script to make sure the camera follows the player.
+
+#### The Map
+
+The whole map is created using Unity's Tilemap system. The game uses the traditional rectangular tiles. There are
+6 types of tiles in the game. There are standard building blocks, spikes, decorations, finish, portals to plane mode,
+portals to cube mode. If the player hits a spike block, he dies. If the player hits a finish block, he wins. Other kinds
+are pretty self-explanatory.
+
 ## Audio
 
 All audio (soundtrack, sound effects) is passed through *AudioMixer* asset.
 Audio volume can be controlled using the slider in the options menu,
 which can be accessed from the start screen.
+
+## Design
+
+Obviously, the design does not match Geometry Dash at all. The goal of this project for me was to learn how to create
+a game with similar mechanics to Geometry Dash, not to create the perfect clone. Spending hours looking or copying game art
+was not worth it for me. Nonetheless, if someone provided the needed assets, it would be very easy to make the game look exactly
+ like Geometry Dash.
