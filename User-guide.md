@@ -31,3 +31,8 @@ I believe it should be possible to easily add more levels using some sort of lev
 
 In traditional geometry dash, there are more forms than the standard cube and plane, but they are not implemented
 here.
+
+## Settings
+
+The only available settings are for the sound volume, which can be accessed from the start page by clicking
+the options button. You can then use the slider to adjust the volume.
