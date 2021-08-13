@@ -20,7 +20,7 @@ The player gameobject has 3 scripts that take care of player controls and moveme
 and as the name suggests, it makes the player move to the right at constant speed. The second script is called Jump,
 which implements jumping. The third script, which is disabled by default, takes care of the plane form of the player.
 
-Currently, the switch between the player forms is done by OnCollision listener of the tiles, that are used as portals.
+Currently, the switch between the player forms (cube and plane) is done by OnCollision listener of the tiles, that are used as portals.
 If we wanted to add more forms of the player, it would definitely by worth it to make a separate script that manages
 player states, but it seemed like an overkill for now.
 
