@@ -45,3 +45,14 @@ Obviously, the design does not match Geometry Dash at all. The goal of this proj
 a game with similar mechanics to Geometry Dash, not to create the perfect clone. Spending hours looking or copying game art
 was not worth it for me. Nonetheless, if someone provided the needed assets, it would be very easy to make the game look exactly
  like Geometry Dash.
+
+## Git and Github
+
+The whole projects was managed using git. The whole process was very chaotic. I had no plan, because I was figuring stuff
+along the way. I tried my best to keep the commits small, but I was not always successful. Nonetheless, git came in very
+useful many times.
+
+### CI/CD
+
+The project uses Github Actions to check for errors and **builds the whole project on every push**. This way
+we know that the project is in good shape and the users can easily download it. This is all thanks to [Game CI](https://game.ci/).
