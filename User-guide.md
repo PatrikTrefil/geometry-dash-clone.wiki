@@ -2,10 +2,9 @@
 
 The simplest way to play is to download the current build from the Github pipeline.
 
-1. Go to [this link](https://github.com/PatrikTrefil/geometry-dash-clone/actions/workflows/build.yml)
-2. Select the latest successful build
-3. Scroll all the way down
-4. Download the executable for your platform
+1. Go to [Releases page](https://github.com/PatrikTrefil/geometry-dash-clone/releases).
+2. Download the build for your platform.
+3. Enjoy.
 
 Alternatively, you can compile the project yourself.
 
