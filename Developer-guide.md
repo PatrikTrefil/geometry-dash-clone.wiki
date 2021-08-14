@@ -66,4 +66,4 @@ useful many times.
 ### CI/CD
 
 The project uses Github Actions to check for errors and **builds the whole project on every push**. This way
-we know that the project is in good shape and the users can easily download it. This is all thanks to [Game CI](https://game.ci/).
+we know that the project is in good shape. This is all thanks to [Game CI](https://game.ci/).
