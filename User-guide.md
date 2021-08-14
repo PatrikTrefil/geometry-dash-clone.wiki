@@ -1,6 +1,6 @@
 ## Installation
 
-The simplest way to play is to download the current build from the Github pipeline.
+The simplest way to play is to follow these steps.
 
 1. Go to [Releases page](https://github.com/PatrikTrefil/geometry-dash-clone/releases).
 2. Download the build for your platform.
