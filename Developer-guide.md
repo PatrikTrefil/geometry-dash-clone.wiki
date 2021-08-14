@@ -38,6 +38,9 @@ There are 3 menus in the game. The restart menu, pause menu, win menu. They are 
 of a Canvas. Canvas holds all the scripts controlling the menus. Menus script provide methods
 that are for all menus. Then we have separate scripts for each menu.
 
+The menus need to control time. Methods for controlling time are provided by the GameTime script,
+which is attached to the Canvas.
+
 ## Audio
 
 All audio (soundtrack, sound effects) is passed through *AudioMixer* asset.
