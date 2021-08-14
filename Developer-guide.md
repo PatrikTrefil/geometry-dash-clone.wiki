@@ -15,7 +15,10 @@ The player gameobject also has a Death script attached to it. This gives
 the player the ability to die. It has one method `Die()`, which is public.
 The gameobject also has an Animator, which is used for the running animation and death animation.
 We use the Kill (script) component to check if we are not hitting a wall, which is done using raycasts,
-and in case the player dies it calls the `Die()` method.
+and in case the player dies it calls the `Die()` method. (I have experimented with different ways
+of detecting wall collisions, but none of them none of them worked reliably. The biggest problem
+was detecting which tile of the tilemap is the player colliding with, because in Unity the whole
+tilemap shares one collider)
 
 The player gameobject has 3 scripts that take care of player controls and movement. The first script is called Movement
 and as the name suggests, it makes the player move to the right at constant speed. The second script is called Jump,
